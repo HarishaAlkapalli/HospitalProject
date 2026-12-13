@@ -1,0 +1,15 @@
+{
+  "name": "kavithah-hospital-project",
+  "version": "1.0.0",
+  "description": "KavithaH Hospitals - Multispecialty Healthcare & Hospital Management Platform (Karimnagar, Telangana)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "setup": "npm install && npm run install:all"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
